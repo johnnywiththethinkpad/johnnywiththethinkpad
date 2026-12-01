@@ -31,4 +31,4 @@ A hardware-based MIDI sequencer built around the BBC micro:bit V2, exploring emb
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) 
 
-![Profile Views](https://komarev.com/ghpvc/?username=johnnywiththethinkpad&color=grey&style=flat-square)
+
