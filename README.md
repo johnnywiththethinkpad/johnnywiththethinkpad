@@ -1,23 +1,34 @@
+# johnnywiththethinkpad
 
-# johnnywiththethinkpad 
-
-
-## Hello, I am johnnywiththethinkpad
-
-### About Me:
-_______________________________________________________________________________________________________________________________________________
-### What I'm doing
-* **Embedded Systems:** Learning and building cool projects 
-_______________________________________________________________________________________________________________________________________________
-### Tech Stack & Tools
-* **Languages:** Python
-_______________________________________________________________________________________________________________________________________________
-### Featured Projects
-* **[micro:midi](https://github.com/johnnywiththethinkpad/micromidi)**:
-An open-source, embedded Digital Audio Workstation (DAW) and loop sequencer built for the micro:bit v2.
-Handles serial-to-MIDI data routing loops under tight 64MHz ARM hardware limitations. Licensed under MIT.
-
-_______________________________________________________________________________________________________________________________________________
+I'm johnnywiththethinkpad, I'm interested in **general computing, systems software, and hardware**.
 
 
 
+## Featured Project
+
+### [ucNT](https://github.com/johnnywiththethinkpad/ucnt)
+An active project exploring executable verification and security decisions in Wine-based environments.
+
+
+
+## Shipped Projects
+
+### [micro:midi](https://github.com/johnnywiththethinkpad/micromidi)
+A hardware-based MIDI sequencer built around the BBC micro:bit V2, exploring embedded programming, hardware interaction, and serial MIDI communication.
+
+
+
+## Interests
+
+- Computer Architecture
+- Systems Software
+- Operating Systems
+- Embedded Systems
+- Hardware Engineering
+- Semiconductor Technology
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) 
+
+![Profile Views](https://komarev.com/ghpvc/?username=johnnywiththethinkpad&color=grey&style=flat-square)
