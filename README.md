@@ -7,7 +7,7 @@ I'm johnnywiththethinkpad, I'm interested in **general computing, systems softwa
 ## Featured Project
 
 ### [ucNT](https://github.com/johnnywiththethinkpad/ucnt)
-An active project exploring executable verification and security decisions in Wine-based environments.
+An active project exploring an independent verification layer for Windows .exe files before they run through compatible execution backends.
 
 
 
